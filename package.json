@@ -1,0 +1,11 @@
+{
+  "name": "dirty-street-cats",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "next": "^14.0.0"
+  }
+}
